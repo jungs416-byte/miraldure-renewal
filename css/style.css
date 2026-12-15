@@ -433,7 +433,7 @@ body.nav-open{overflow:hidden}
 .adm-actions .btn:nth-child(4){grid-column:span 2}
 
 /* ---------------- Daily gallery ---------------- */
-.daily{background:var(--white)}
+.daily{background:var(--white);padding-top:80px}
 .daily-links{display:flex;flex-wrap:wrap;gap:8px}
 .photo-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:198px;gap:14px}
 .shot{
@@ -633,6 +633,7 @@ body.nav-open{overflow:hidden}
   .pillars{grid-template-columns:1fr}
   .service{flex-basis:calc(33.333% - 11px)}
   .section{padding:72px 0}
+  .daily{padding-top:64px}
   .footer-note{text-align:left}
   .road-card{padding:24px 22px 22px}
   .photo-grid{grid-auto-rows:140px}
@@ -653,6 +654,7 @@ body.nav-open{overflow:hidden}
   .hero-badge{min-width:0;padding:14px 16px;right:0;bottom:-24px;left:8px}
   .hero-badge strong{font-size:16px}
   .section{padding:60px 0}
+  .daily{padding-top:52px}
   .section-head{margin-bottom:32px}
   .section-lead{font-size:15.5px}
   .story-grid{grid-template-columns:1fr}
